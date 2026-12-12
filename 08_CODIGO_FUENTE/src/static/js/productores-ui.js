@@ -42,7 +42,16 @@ async function api(url, opciones = {}) {
 
 function mostrarMensaje(elemento, texto, error = false) {
     elemento.textContent = texto;
-    elemento.classList.toggle("is-error", error);
+
+    elemento.classList.remove(
+        "animal-message-success",
+        "animal-message-error"
+    );
+
+    elemento.classList.add("animal-message");
+    elemento.classList.add(
+        error ? "animal-message-error" : "animal-message-success"
+    );
 }
 
 function limpiarFormularioProductor() {
