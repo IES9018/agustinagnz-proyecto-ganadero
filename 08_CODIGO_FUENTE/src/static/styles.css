@@ -1170,11 +1170,25 @@ textarea:focus-visible,
 }
 
 .animal-message-success {
+    display: inline-block;
+    padding: 10px 18px;
+    margin-top: 12px;
     color: #245c36;
+    background-color: #d1fae0;
+    border: 1px solid #86c99b;
+    border-radius: 7px;
+    font-weight: 600;
 }
 
 .animal-message-error {
+    display: inline-block;
+    padding: 10px 18px;
+    margin-top: 12px;
     color: #8a1c1c;
+    background-color: #fee2e2;
+    border: 1px solid #f5aaaa;
+    border-radius: 7px;
+    font-weight: 600;
 }
 
 .user-profile {
